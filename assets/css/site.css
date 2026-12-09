@@ -180,3 +180,38 @@ input:focus, select:focus
 {
 	border:2px solid red !important;
 }
+/* Laboratory 7: accessibility overrides, shared by both pages. */
+.a11y-skip {
+    position: absolute; top: 0; left: 0; z-index: 10000;
+    transform: translateY(-150%); padding: .75rem 1rem;
+    background: #fff; color: #222 !important; text-decoration: underline;
+}
+.a11y-skip:focus { transform: translateY(0); }
+:focus-visible { outline: 3px solid #174ea6 !important; outline-offset: 3px; }
+.footer :focus-visible, .promo :focus-visible { outline-color: #fff !important; }
+#best-picks:focus, #content:focus { outline: 3px solid #174ea6; outline-offset: 4px; }
+.text-gray-350, .text-gray-400, .text-muted { color: #595959 !important; }
+.text-primary { color: #a32d23 !important; }
+.btn-primary, .card-circle { background-color: #a32d23; border-color: #a32d23; color: #fff; }
+.btn-primary:hover, .btn-primary:focus, .btn-primary:not(:disabled):not(.disabled):active { background-color: #84251c; border-color: #84251c; color: #fff; }
+.bg-dark-40 { background-color: rgba(0,0,0,.75) !important; }
+.form-control::placeholder { color: #595959; opacity: 1; }
+.form-control-gray-700::placeholder { color: #d9d9d9; opacity: 1; }
+.form-control-gray-700:focus::placeholder { color: #d9d9d9; }
+.custom-control-input:focus-visible ~ .custom-control-label::before { outline: 3px solid #174ea6; outline-offset: 3px; }
+.custom-control-input:checked ~ .custom-control-label::before { background-color: #a32d23; border-color: #a32d23; }
+.custom-control-label::before, .form-control, .custom-select { border-color: #767676; }
+.a11y-product-title { font-size: 1rem; line-height: 1.4; margin: 0; }
+.a11y-shipping { border: 1px solid #767676; padding: 1rem; }
+.a11y-shipping legend { width: auto; padding: 0 .25rem; font-weight: 600; }
+@media (max-width: 991px) {
+    #navbarCollapse { display: block; width: 100%; }
+    #navbarCollapse .navbar-nav { flex-wrap: wrap; }
+}
+.topSeller .nav-link.active, .topSeller .nav-link:hover { color: #a32d23 !important; }
+#create-account p a { color: #a32d23; text-decoration: underline; }
+#create-account p a:hover { color: #84251c; }
+.custom-control-label { color: #595959; }
+.custom-control-label::before { border: 1px solid #767676; background-color: #fff; }
+.custom-control-input:checked ~ .custom-control-label::before { border-color: #a32d23; background-color: #a32d23; }
+.itemHeader :focus-visible { outline-color: #fff !important; }
